@@ -1,5 +1,5 @@
 # Table : Information collected by various source
 
-|SL.NO|Project Name|Electronic Components|Mechanical Components|Mechnanism/working principle identified|links|
-|-----|------------|---------------------|---------------------|---------------------------------------|-----|
-|
+|Project Name|Electronic Components|Mechanical Components|Mechnanism/working principle identified|links|
+|------------|---------------------|---------------------|---------------------------------------|-----|
+|Agricultural Pesticide Spraying Bot|12v DC gear motor,12v DC pump,single channel 5v Relay module,power on off switch 20 amps,Arduino Uno,MG996R Servo motor,hc-05 Bluetooth module,Battery 12v 7amp|DC to DC buck converter,Blue reserve water tank|Relay module is a electrical switch controlled by electromagnet.Electromagnet is activated by low power pulse from the micro controller,once it get activated the electromagnet pull to open or to close circuit|https://create.arduino.cc/projecthub/embeddedlab786/agricultural-pesticide-spraying-robot-ad3c15|
